@@ -1,0 +1,162 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXFileReference section */
+	4F3E94508A8A43309DC90799 /* FlynanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FlynanceApp.swift"; sourceTree = "<group>"; };
+	30E5DA2DE97C4C2FBD101C9A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Models.swift"; sourceTree = "<group>"; };
+	1A83DDDE0865412498F1F11D /* FinanceCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/FinanceCalculator.swift"; sourceTree = "<group>"; };
+	E8744F2200CC4E09846E6C29 /* SeedDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/SeedDataService.swift"; sourceTree = "<group>"; };
+	82349FF3997E4D51BAC9E044 /* CurrencyFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Utils/CurrencyFormatter.swift"; sourceTree = "<group>"; };
+	23FA27B250F54977AC40B0AC /* TransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/TransactionsView.swift"; sourceTree = "<group>"; };
+	78371D93BAAB4332B08B9002 /* AccountsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/AccountsView.swift"; sourceTree = "<group>"; };
+	0E0A47A0A850442D8CAF221E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/HomeView.swift"; sourceTree = "<group>"; };
+	D4C6E3473297478EAF95C77E /* GoalFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/GoalFormView.swift"; sourceTree = "<group>"; };
+	891D540EEA2449B295C0D1D8 /* SubscriptionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/SubscriptionsView.swift"; sourceTree = "<group>"; };
+	2DA55F387F9B4A8EB41E8A29 /* SubscriptionFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/SubscriptionFormView.swift"; sourceTree = "<group>"; };
+	5FCBD15F016241308042F831 /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/GoalsView.swift"; sourceTree = "<group>"; };
+	0B000A61577747409F8FBF60 /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/ReportsView.swift"; sourceTree = "<group>"; };
+	80BF8B27A6234562ADF6241F /* BudgetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/BudgetsView.swift"; sourceTree = "<group>"; };
+	AA8A280554B34801A8C72AEC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/SettingsView.swift"; sourceTree = "<group>"; };
+	BC92724BF7CA425C8C8E8997 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/ContentView.swift"; sourceTree = "<group>"; };
+	6EE3918627264440BE9530F5 /* BudgetFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/BudgetFormView.swift"; sourceTree = "<group>"; };
+	52BE43A4B3CB44B98DD0B19A /* TransactionFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/TransactionFormView.swift"; sourceTree = "<group>"; };
+	725D4DA5A06D4E458C97BC46 /* AccountFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/AccountFormView.swift"; sourceTree = "<group>"; };
+	013EABA63AD142928FFC5AB4 /* FlynanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FlynanceTests/FlynanceTests.swift"; sourceTree = "<group>"; };
+	6ED42FE4C7074B84BBA2076F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+	4C0AF40D2E2A44C0A523A21E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Resources/Assets.xcassets"; sourceTree = "<group>"; };
+	058BB5C168CE48839678FA18 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = "Resources/fr.lproj/Localizable.strings"; sourceTree = "<group>"; };
+	37D9BD6B47FD48C1A464ADD3 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = "Resources/en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXBuildFile section */
+	4315EFD9BA2B49519FB1FF9E /* FlynanceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F3E94508A8A43309DC90799 /* FlynanceApp.swift */; };
+	FB2B0B5C025B4BCF99785BE2 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30E5DA2DE97C4C2FBD101C9A /* Models.swift */; };
+	5EE624362FC349C0903B5F85 /* FinanceCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A83DDDE0865412498F1F11D /* FinanceCalculator.swift */; };
+	50177E78FD7F4A84978CCAED /* SeedDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8744F2200CC4E09846E6C29 /* SeedDataService.swift */; };
+	0E834531150C40F6BD73EE62 /* CurrencyFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82349FF3997E4D51BAC9E044 /* CurrencyFormatter.swift */; };
+	DDDEBE94836F4C78912BB571 /* TransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23FA27B250F54977AC40B0AC /* TransactionsView.swift */; };
+	5B79F86BF2F64D81945BDC8A /* AccountsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78371D93BAAB4332B08B9002 /* AccountsView.swift */; };
+	74FBC9DDE2F44CB8A1817E0D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E0A47A0A850442D8CAF221E /* HomeView.swift */; };
+	9D004D66A11A40E58B2A94F4 /* GoalFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4C6E3473297478EAF95C77E /* GoalFormView.swift */; };
+	BA5DCC9080E44362A2BED3A9 /* SubscriptionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891D540EEA2449B295C0D1D8 /* SubscriptionsView.swift */; };
+	C7CB4F28EE35416495FFCDFA /* SubscriptionFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DA55F387F9B4A8EB41E8A29 /* SubscriptionFormView.swift */; };
+	46D11EA2A9664014AEFC9535 /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FCBD15F016241308042F831 /* GoalsView.swift */; };
+	2E765545047C4A1A80B8BEFE /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B000A61577747409F8FBF60 /* ReportsView.swift */; };
+	C2B52B433A384011A4277901 /* BudgetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80BF8B27A6234562ADF6241F /* BudgetsView.swift */; };
+	D69885A7E9C84A529D821817 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA8A280554B34801A8C72AEC /* SettingsView.swift */; };
+	3376100E3AE944A39266D12C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC92724BF7CA425C8C8E8997 /* ContentView.swift */; };
+	2804948ACD6241B7981132E3 /* BudgetFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE3918627264440BE9530F5 /* BudgetFormView.swift */; };
+	D95C10AA5CE24AF18D9A6DD2 /* TransactionFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BE43A4B3CB44B98DD0B19A /* TransactionFormView.swift */; };
+	64C2CF6257D24737899B0331 /* AccountFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725D4DA5A06D4E458C97BC46 /* AccountFormView.swift */; };
+	9B1C2256899A48EC8F1F3F05 /* FlynanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 013EABA63AD142928FFC5AB4 /* FlynanceTests.swift */; };
+	E5A6AF254182404098F9011E /* Info.plist in Sources */ = {isa = PBXBuildFile; fileRef = 6ED42FE4C7074B84BBA2076F /* Info.plist */; };
+	DA6D978F7BB2446F90FF64BF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4C0AF40D2E2A44C0A523A21E /* Assets.xcassets */; };
+	D7EEA2B5139940139C89C49D /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 058BB5C168CE48839678FA18 /* Localizable.strings */; };
+	DB42C6DCB3324D279D61E0DB /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 37D9BD6B47FD48C1A464ADD3 /* Localizable.strings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXGroup section */
+	D1E2F3A4B5C6D7E8F9A0B1C2 = {isa = PBXGroup; children = (E1F2A3B4C5D6E7F8A9B0C1D2, E1A2B3C4D5F6A7B8C9D0E1F3, D1F2A3B4C5E6F7A8B9C0D1E3); sourceTree = "<group>"; };
+	E1F2A3B4C5D6E7F8A9B0C1D2 = {isa = PBXGroup; children = (
+	4F3E94508A8A43309DC90799 /* FlynanceApp.swift */,
+	30E5DA2DE97C4C2FBD101C9A /* Models.swift */,
+	1A83DDDE0865412498F1F11D /* FinanceCalculator.swift */,
+	E8744F2200CC4E09846E6C29 /* SeedDataService.swift */,
+	82349FF3997E4D51BAC9E044 /* CurrencyFormatter.swift */,
+	23FA27B250F54977AC40B0AC /* TransactionsView.swift */,
+	78371D93BAAB4332B08B9002 /* AccountsView.swift */,
+	0E0A47A0A850442D8CAF221E /* HomeView.swift */,
+	D4C6E3473297478EAF95C77E /* GoalFormView.swift */,
+	891D540EEA2449B295C0D1D8 /* SubscriptionsView.swift */,
+	2DA55F387F9B4A8EB41E8A29 /* SubscriptionFormView.swift */,
+	5FCBD15F016241308042F831 /* GoalsView.swift */,
+	0B000A61577747409F8FBF60 /* ReportsView.swift */,
+	80BF8B27A6234562ADF6241F /* BudgetsView.swift */,
+	AA8A280554B34801A8C72AEC /* SettingsView.swift */,
+	BC92724BF7CA425C8C8E8997 /* ContentView.swift */,
+	6EE3918627264440BE9530F5 /* BudgetFormView.swift */,
+	52BE43A4B3CB44B98DD0B19A /* TransactionFormView.swift */,
+	725D4DA5A06D4E458C97BC46 /* AccountFormView.swift */,
+	); path = Flynance; sourceTree = "<group>"; }
+	E1A2B3C4D5F6A7B8C9D0E1F3 = {isa = PBXGroup; children = (
+	013EABA63AD142928FFC5AB4 /* FlynanceTests.swift */,
+	); path = FlynanceTests; sourceTree = "<group>"; }
+	D1F2A3B4C5E6F7A8B9C0D1E3 = {isa = PBXGroup; children = (
+	6ED42FE4C7074B84BBA2076F /* Info.plist */,
+	4C0AF40D2E2A44C0A523A21E /* Assets.xcassets */,
+	058BB5C168CE48839678FA18 /* Localizable.strings */,
+	37D9BD6B47FD48C1A464ADD3 /* Localizable.strings */,
+	); name = Resources; path = Flynance/Resources; sourceTree = "<group>"; }
+/* End PBXGroup section */
+
+/* Begin PBXSourcesBuildPhase section */
+	0B486CF5F4294EFCAF94AA9D /* Sources */ = {isa = PBXSourcesBuildPhase; files = (
+	4315EFD9BA2B49519FB1FF9E /* FlynanceApp.swift in Sources */,
+	FB2B0B5C025B4BCF99785BE2 /* Models.swift in Sources */,
+	5EE624362FC349C0903B5F85 /* FinanceCalculator.swift in Sources */,
+	50177E78FD7F4A84978CCAED /* SeedDataService.swift in Sources */,
+	0E834531150C40F6BD73EE62 /* CurrencyFormatter.swift in Sources */,
+	DDDEBE94836F4C78912BB571 /* TransactionsView.swift in Sources */,
+	5B79F86BF2F64D81945BDC8A /* AccountsView.swift in Sources */,
+	74FBC9DDE2F44CB8A1817E0D /* HomeView.swift in Sources */,
+	9D004D66A11A40E58B2A94F4 /* GoalFormView.swift in Sources */,
+	BA5DCC9080E44362A2BED3A9 /* SubscriptionsView.swift in Sources */,
+	C7CB4F28EE35416495FFCDFA /* SubscriptionFormView.swift in Sources */,
+	46D11EA2A9664014AEFC9535 /* GoalsView.swift in Sources */,
+	2E765545047C4A1A80B8BEFE /* ReportsView.swift in Sources */,
+	C2B52B433A384011A4277901 /* BudgetsView.swift in Sources */,
+	D69885A7E9C84A529D821817 /* SettingsView.swift in Sources */,
+	3376100E3AE944A39266D12C /* ContentView.swift in Sources */,
+	2804948ACD6241B7981132E3 /* BudgetFormView.swift in Sources */,
+	D95C10AA5CE24AF18D9A6DD2 /* TransactionFormView.swift in Sources */,
+	64C2CF6257D24737899B0331 /* AccountFormView.swift in Sources */,
+	); runOnlyForDeploymentPostprocessing = 0; }}
+	59BF552430D247D5B5FBD71A /* Sources */ = {isa = PBXSourcesBuildPhase; files = (
+	9B1C2256899A48EC8F1F3F05 /* FlynanceTests.swift in Sources */,
+	); runOnlyForDeploymentPostprocessing = 0; }}
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+	3972600D692F49F2B5D46368 /* Resources */ = {isa = PBXResourcesBuildPhase; files = (
+	E5A6AF254182404098F9011E /* Info.plist in Resources */,
+	DA6D978F7BB2446F90FF64BF /* Assets.xcassets in Resources */,
+	D7EEA2B5139940139C89C49D /* Localizable.strings in Resources */,
+	DB42C6DCB3324D279D61E0DB /* Localizable.strings in Resources */,
+	); runOnlyForDeploymentPostprocessing = 0; }}
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+	B72A861B135A4751AA4B54B0 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; files = (); runOnlyForDeploymentPostprocessing = 0; }
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+	B1C2D3E4F5A6B7C8D9E0F1A2 /* Flynance */ = {isa = PBXNativeTarget; buildConfigurationList = CFG_MAIN; buildPhases = (0B486CF5F4294EFCAF94AA9D, B72A861B135A4751AA4B54B0, 3972600D692F49F2B5D46368); buildRules = (); dependencies = (); name = Flynance; productName = Flynance; productType = "com.apple.product-type.application"; };
+	C1D2E3F4A5B6C7D8E9F0A1B2 /* FlynanceTests */ = {isa = PBXNativeTarget; buildConfigurationList = CFG_TEST; buildPhases = (59BF552430D247D5B5FBD71A); buildRules = (); dependencies = (); name = FlynanceTests; productName = FlynanceTests; productType = "com.apple.product-type.bundle.unit-test"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+	A1B2C3D4E5F6A7B8C9D0E1F0 /* Project object */ = {isa = PBXProject; buildConfigurationList = CFG_ROOT; compatibilityVersion = "Xcode 15.0"; developmentRegion = fr; hasScannedForEncodings = 0; knownRegions = (en, fr); mainGroup = D1E2F3A4B5C6D7E8F9A0B1C2; productRefGroup = D1E2F3A4B5C6D7E8F9A0B1C2; projectDirPath = ""; projectRoot = ""; targets = (B1C2D3E4F5A6B7C8D9E0F1A2, C1D2E3F4A5B6C7D8E9F0A1B2); };
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+	CFG_MAIN_DEBUG = {isa = XCBuildConfiguration; buildSettings = {INFOPLIST_FILE = Flynance/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.example.flynance; PRODUCT_NAME = Flynance; SWIFT_VERSION = 5.9; IPHONEOS_DEPLOYMENT_TARGET = 17.0;}; name = Debug;};
+	CFG_MAIN_RELEASE = {isa = XCBuildConfiguration; buildSettings = {INFOPLIST_FILE = Flynance/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.example.flynance; PRODUCT_NAME = Flynance; SWIFT_VERSION = 5.9; IPHONEOS_DEPLOYMENT_TARGET = 17.0;}; name = Release;};
+	CFG_TEST_DEBUG = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = FlynanceTests; SWIFT_VERSION = 5.9;}; name = Debug;};
+	CFG_TEST_RELEASE = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = FlynanceTests; SWIFT_VERSION = 5.9;}; name = Release;};
+	CFG_ROOT_DEBUG = {isa = XCBuildConfiguration; buildSettings = {}; name = Debug;};
+	CFG_ROOT_RELEASE = {isa = XCBuildConfiguration; buildSettings = {}; name = Release;};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+	CFG_MAIN = {isa = XCConfigurationList; buildConfigurations = (CFG_MAIN_DEBUG, CFG_MAIN_RELEASE); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug;};
+	CFG_TEST = {isa = XCConfigurationList; buildConfigurations = (CFG_TEST_DEBUG, CFG_TEST_RELEASE); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug;};
+	CFG_ROOT = {isa = XCConfigurationList; buildConfigurations = (CFG_ROOT_DEBUG, CFG_ROOT_RELEASE); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug;};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = A1B2C3D4E5F6A7B8C9D0E1F0;
+}
